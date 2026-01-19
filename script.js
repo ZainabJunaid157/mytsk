@@ -1,0 +1,15 @@
+var amount = parseInt(prompt("Enter the Amount You want to Withdraw"));
+var x = 5000;
+var y = 1000;
+var z = 500;
+var rr1= parseInt(amount/x);
+console.log("User will Get"+ rr1 + "of 5000");
+var multi1 = parseInt(rr1*x);
+var a = parseInt(amount-multi1);
+var rr2 = parseInt(a/y);
+console.log("User will Get"+ rr2 + "of 1000");
+var multi2 = parseInt(rr2*y);
+var b = parseInt(multi1 + multi2);
+var c = parseInt(amount-b);
+var rr3 = parseInt(c/z);
+console.log("User will Get"+ rr3 + "of 500");
